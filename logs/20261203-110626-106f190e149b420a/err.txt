@@ -1,0 +1,126 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-rtcvxedr\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-rtcvxedr\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-agvijikb\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-agvijikb\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-ftz6oinm\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-ftz6oinm\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-jv5hhghm\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-jv5hhghm\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-n87174de\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-n87174de\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-74hhr3mn\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-74hhr3mn\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-9tha7m2a\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-9tha7m2a\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-t1b68vyd\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-t1b68vyd\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-d3xxp8rq\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-d3xxp8rq\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-alqbejo_\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-alqbejo_\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-awf294p4\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-awf294p4\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-hpp74q3e\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-hpp74q3e\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-slx55gt9\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-slx55gt9\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-2cdak69u\main.py", line 10, in <module>
+    print(is_prime_number(x))
+          ~~~~~~~~~~~~~~~^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-2cdak69u\main.py", line 2, in is_prime_number
+    for i in range(2,n):
+                     ^
+NameError: name 'n' is not defined

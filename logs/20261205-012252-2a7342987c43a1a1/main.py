@@ -1,0 +1,10 @@
+def hamming_distance(x: int, y: int) -> int:
+  count = 0
+  while x > 0 and y>0 :
+    x = x % 2
+    x = x // 2
+    count += 1
+    # Add your code here
+   
+x, y = map(int, input().split())
+print(hamming_distance(x, y))

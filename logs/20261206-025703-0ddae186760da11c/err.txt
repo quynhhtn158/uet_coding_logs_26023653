@@ -1,0 +1,18 @@
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-a8h7slpm\main.py", line 11, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-a8h7slpm\main.py", line 6, in index_of_k
+    retrun -1
+    ^^^^^^
+NameError: name 'retrun' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-vnvehj03\main.py", line 11, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-vnvehj03\main.py", line 6, in index_of_k
+    retrun -1
+    ^^^^^^
+NameError: name 'retrun' is not defined
