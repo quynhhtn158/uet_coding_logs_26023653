@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-ndfxd07g\main.py", line 3, in <module>
+    c = a[1:b:2]
+        ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-av08b8af\main.py", line 3, in <module>
+    c = a[1:b:2]
+        ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-4ctis3vt\main.py", line 3, in <module>
+    c = a[1:b:2]
+        ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-bz4ggqet\main.py", line 3, in <module>
+    c = a[1:b:2]
+        ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-nizp536a\main.py", line 3, in <module>
+    c = a[1:b:2]
+        ^
+NameError: name 'a' is not defined

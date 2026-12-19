@@ -1,0 +1,40 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-cshm5elp\main.py", line 1, in <module>
+    m = eval(input())
+  File "<string>", line 1
+    There's a fire that burns inside.
+         ^
+SyntaxError: unterminated string literal (detected at line 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-pwt2lc75\main.py", line 1, in <module>
+    m = eval(input())
+  File "<string>", line 1
+    It's an instinct that never lies. The target's tattooed between our eyes.
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-dym5bhjt\main.py", line 1, in <module>
+    m = eval(input())
+  File "<string>", line 1
+    Everyone's watching through your eyes. There's only two options. Win or die, win or die. Win or die, die, die, die, die.
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-aufzbshs\main.py", line 1, in <module>
+    m = eval(input())
+  File "<string>", line 1
+    It went from a spark to an open flame. Now destiny's calling out your name. So reply, so reply.
+                                                      ^
+SyntaxError: unterminated string literal (detected at line 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-s450hzka\main.py", line 1, in <module>
+    m = eval(input())
+  File "<string>", line 1
+    And ignite. Ignite. Ignite. Ignite.
+        ^^^^^^
+SyntaxError: invalid syntax

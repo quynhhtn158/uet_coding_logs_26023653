@@ -1,0 +1,13 @@
+def binay_search(arr,left,right,target):
+  while left <= right:
+    mid = (left + right)//2
+    if arr[mid] == target:
+      return mid
+    elif arr[mid] < target:
+      mid += 1
+    else:
+      mid -= 1
+  return -1
+arr = list(map(int,input().split()))
+target = int(input())
+print(binay_search(arr,0,len(arr)-1,target))

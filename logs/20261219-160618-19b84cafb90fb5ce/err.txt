@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-hmvmmx7r\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-iopjm_3n\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-pyyizp7j\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-xp7ly7ms\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-0xkoifrz\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-fs0d8z_6\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-8ggvmm17\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-22jzyflo\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-z1co7y2h\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-pkhoa7e7\main.py", line 10, in <module>
+    b = list(map(int,opend(0).read().split()))
+                     ^^^^^
+NameError: name 'opend' is not defined. Did you mean: 'open'?

@@ -1,0 +1,9 @@
+# Write your code here
+def danh_sach(n,x):
+  m = {}
+  for i in range(len(n)):
+    for j in range(len(n)-1):
+      if n[i] + n[j] == x:
+        (a,b) = (n[i],n[j])
+        
+        

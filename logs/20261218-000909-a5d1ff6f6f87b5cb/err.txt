@@ -1,0 +1,17 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-n4wgr2te\main.py", line 5, in <module>
+    a[i] = a[i] + 1
+           ~^^^
+KeyError: 3
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-kitwmo5y\main.py", line 5, in <module>
+    a[i] = a[i] + 1
+           ~^^^
+KeyError: 3
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-yseo_5n6\main.py", line 16, in <module>
+    b = min(b)
+ValueError: min() iterable argument is empty

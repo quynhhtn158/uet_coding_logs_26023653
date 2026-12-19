@@ -1,0 +1,8 @@
+m = input()
+n = input()
+dem = 0
+for i in range(len(n)):
+  if m[i: i+len(n)] == n:
+    dem += 1
+print(dem)
+  

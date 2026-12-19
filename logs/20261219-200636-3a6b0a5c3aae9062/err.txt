@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-5oe51rji\main.py", line 9, in <module>
+    sorted(a).append(sorted(b),reversed = False)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes no keyword arguments
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-242upe9y\main.py", line 9, in <module>
+    sorted(a).append(sorted(b),reversed = False)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes no keyword arguments
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-hfbivuwg\main.py", line 9, in <module>
+    sorted(a).append(sorted(b),reversed = False)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes no keyword arguments
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-m0awfnh8\main.py", line 9, in <module>
+    sorted(a).append(sorted(b),reversed = False)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes no keyword arguments
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-fjcrz0p6\main.py", line 9, in <module>
+    sorted(a).append(sorted(b),reversed = False)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes no keyword arguments

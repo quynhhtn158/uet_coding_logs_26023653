@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-ieyo1qhv\main.py", line 5
+    if n[i] % 2 == 0 or n[i] = 0:
+                             ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-0isgydni\main.py", line 5
+    if n[i] % 2 == 0 or n[i] = 0:
+                             ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-qzeewmr6\main.py", line 5
+    if n[i] % 2 == 0 or n[i] = 0:
+                             ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-pqb6ad_7\main.py", line 5
+    if n[i] % 2 == 0 or n[i] = 0:
+                             ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-ta1xf1t4\main.py", line 5
+    if n[i] % 2 == 0 or n[i] = 0:
+                             ^
+SyntaxError: invalid syntax

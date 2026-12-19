@@ -1,0 +1,10 @@
+# Write your code here
+n = list(map(int,input().split()))
+k = int(input())
+m = []
+for i in range(len(n)):
+  for j in range(i+1,len(n)):
+    if n[i] + n[j] == k:
+      a = [n[i],n[j]]
+      if a not in m:
+print(list(sorted(m.append(tuple(a)))))

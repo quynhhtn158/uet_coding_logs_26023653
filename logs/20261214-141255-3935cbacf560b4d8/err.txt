@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-87lvsxnc\main.py", line 10
+    print(list(sorted(m.append(tuple(a)))))
+IndentationError: expected an indented block after 'if' statement on line 9
+=== #2 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-x66xgjq0\main.py", line 10
+    print(list(sorted(m.append(tuple(a)))))
+IndentationError: expected an indented block after 'if' statement on line 9
+=== #3 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-nu9psimj\main.py", line 10
+    print(list(sorted(m.append(tuple(a)))))
+IndentationError: expected an indented block after 'if' statement on line 9
+=== #4 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-4vwa2ufx\main.py", line 10
+    print(list(sorted(m.append(tuple(a)))))
+IndentationError: expected an indented block after 'if' statement on line 9
+=== #5 ===
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-k5l4v7bv\main.py", line 10
+    print(list(sorted(m.append(tuple(a)))))
+IndentationError: expected an indented block after 'if' statement on line 9

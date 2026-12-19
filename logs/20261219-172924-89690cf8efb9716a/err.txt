@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-cb5m9odc\main.py", line 5, in <module>
+    if m[i: i+len(n)] == n:
+       ~^^^^^^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-6tofyysi\main.py", line 5, in <module>
+    if m[i: i+len(n)] == n:
+       ~^^^^^^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-9qjlma27\main.py", line 5, in <module>
+    if m[i: i+len(n)] == n:
+       ~^^^^^^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-xjvqj9ig\main.py", line 5, in <module>
+    if m[i: i+len(n)] == n:
+       ~^^^^^^^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\NHUQUY~1\AppData\Local\Temp\py-run-0fpdyahy\main.py", line 5, in <module>
+    if m[i: i+len(n)] == n:
+       ~^^^^^^^^^^^^^
+TypeError: 'map' object is not subscriptable
